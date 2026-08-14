@@ -1,7 +1,5 @@
 from rich import print
 from rich.panel import Panel
-CYAN = "\033[36m"
-RESET = "\033[0m"
 
 estoque = {"AMOXILINA": 23, "DIPIRONA": 31, "DORFLEX": 12, "BUSCOPAN": 6,
            "PARACETAMOL": 50, "DORALGINA": 8, "EPOCLER": 17, "ASPIRINA": 20,
