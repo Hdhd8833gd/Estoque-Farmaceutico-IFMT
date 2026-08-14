@@ -35,3 +35,5 @@ while True:
     else:
         print("[red]Programa Encerrado[/red]")
         break
+
+    print(123)
