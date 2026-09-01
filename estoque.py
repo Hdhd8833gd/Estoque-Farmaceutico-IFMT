@@ -7,11 +7,17 @@ estoque = {"AMOXILINA": 23, "DIPIRONA": 31, "DORFLEX": 12, "BUSCOPAN": 6,
              "CATAFLAM": 4, "NEOSALDINA": 34, "TYLENOL": 6, "ALIVIUM": 23,
                "DECONGEX": 37}
 
+senha_historico = "1234"
+historico = []
+
 while True:
 
     print(Panel(f"", title="[white]Estoque Atual[/white]", subtitle="[white]Farmácia[/white]", border_style="cyan"))
 
-    decisao1 = int(input("[1] -- Abrir estoque \n[2] -- Fechar programa "))
+    usuario = str(input("Digite seu nome: "))
+    historico.append(usuario)
+
+    decisao1 = int(input("[1] -- Abrir estoque \n[2] -- Fechar programa \n[3] -- Abrir histórico"))
 
     if decisao1 == 1:
         print(Panel(f"{estoque}", title="[white]Estoque[/white]", border_style="cyan"))
@@ -36,6 +42,16 @@ while True:
 
         else:
             print("[red]Nenhum valor válido[/red]")
+            continue
+    elif decisao1 == 3:
+        password = (input("Insira o PIN: "))
+
+        if password == senha_historico:
+            mensagem = f"[green]PIN correto[/green] \nUsuarios recentes \n{historico}"
+            print(mensagem)
+
+        else:
+            print("[red]PIN inválido[/red]")
             continue
 
     else:
