@@ -63,7 +63,7 @@ while True:
             continue
     
     elif decisao1 == "4":
-       decisao_senha = input("[1] -- Trocar senha ").strip()
+       decisao_senha = input("----\n[1] -- Trocar senha ").strip()
 
        if decisao_senha == "1":
           senha_atual = input("Digite o PIN atual: ")
@@ -71,13 +71,13 @@ while True:
           if senha_atual == senha_historico:
               novo_PIN = input("Digite o novo PIN: ")
               senha_historico = novo_PIN
-              print("[green]PIN alterado[\green]")
+              print("[green]PIN alterado[/green]")
               continue
           else:
-             print("[red]Erro[\red]")  
+             print("[red]Erro[/red]")  
 
        else:
-           print("[red]Erro[\red]")  
+           print("[red]Erro[/red]")  
            continue
 
 
